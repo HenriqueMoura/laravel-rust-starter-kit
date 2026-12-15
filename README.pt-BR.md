@@ -7,7 +7,13 @@
 <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-MIT-blue" alt="Licença MIT"></a>
 </p>
 
-<p align="center"><a href="README.md">Read in English</a></p>
+<p align="center">
+<a href="README.md">🇺🇸 English</a> ·
+<strong>🇧🇷 Português</strong> ·
+<a href="README.es.md">🇪🇸 Español</a> ·
+<a href="README.ru.md">🇷🇺 Русский</a> ·
+<a href="README.zh-CN.md">🇨🇳 简体中文</a>
+</p>
 
 | Login | Dashboard | Usuários |
 | --- | --- | --- |
