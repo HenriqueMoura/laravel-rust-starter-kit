@@ -35,6 +35,8 @@ It follows the structure of Laravel's official [Vue starter kit](https://laravel
 - Rust 1.99 or later
 - Node.js 22.18, 24.11, or 26 and later
 - PostgreSQL, running locally (the tests use it too)
+
+`laravel --version` must print `Laravel CLI`. If it prints `Laravel Installer`, that is the PHP installer (it ships with [Laravel Herd](https://herd.laravel.com)), and commands fail with `There are no commands defined in the "key" namespace`. Put `~/.laravel/bin` first on your `PATH`, or use `cargo run -- <command>`.
 - The [Laravel CLI](https://laravel.com/rust/docs/installation) (optional: every `laravel <command>` below also works as `cargo run -- <command>`)
 
 ## Getting started

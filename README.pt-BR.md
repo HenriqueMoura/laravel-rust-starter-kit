@@ -37,6 +37,8 @@ A interface e as mensagens de validação estão em inglês, como no framework.
 - Rust 1.99 ou mais novo
 - Node.js 22.18, 24.11, ou 26 e mais novos
 - PostgreSQL rodando na máquina (os testes também usam)
+
+O `laravel --version` precisa mostrar `Laravel CLI`. Se mostrar `Laravel Installer`, é o instalador do PHP (vem com o [Laravel Herd](https://herd.laravel.com)), e os comandos falham com `There are no commands defined in the "key" namespace`. Coloque `~/.laravel/bin` antes no seu `PATH`, ou use `cargo run -- <comando>`.
 - A [CLI do Laravel](https://laravel.com/rust/docs/installation) (opcional: todo `laravel <comando>` abaixo também funciona como `cargo run -- <comando>`)
 
 ## Como começar
